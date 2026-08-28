@@ -1,0 +1,48 @@
+# depslib dependency file v1.0
+1774929696 source:c:\users\toshiba\documents\cprogramming\calculatrice\main.c
+	<stdio.h>
+	"Addition.h"
+	"Soustraction.h"
+	"Multiplication.h"
+	"Division.h"
+
+1774908907 c:\users\toshiba\documents\cprogramming\calculatrice\addition.h
+
+1774908907 c:\users\toshiba\documents\cprogramming\calculatrice\soustraction.h
+
+1774908907 c:\users\toshiba\documents\cprogramming\calculatrice\multiplication.h
+
+1774910017 source:c:\users\toshiba\documents\cprogramming\calculatrice\multiplication.c
+	"Multiplication.h"
+
+1774909573 source:c:\users\toshiba\documents\cprogramming\calculatrice\addition.c
+	"Addition.h"
+
+1774909573 source:c:\users\toshiba\documents\cprogramming\calculatrice\soustraction.c
+	"Soustraction.h"
+
+1774929911 source:c:\users\toshiba\documents\cprogramming\calculatrice\division.c
+	"Division.h"
+
+1774929273 c:\users\toshiba\documents\cprogramming\calculatrice\division.h
+
+1774909573 source:c:\users\toshiba\documents\projet en c\calculatrice\addition.c
+	"Addition.h"
+
+1774908907 c:\users\toshiba\documents\projet en c\calculatrice\addition.h
+
+1774929911 source:c:\users\toshiba\documents\projet en c\calculatrice\division.c
+	"Division.h"
+
+1774929273 c:\users\toshiba\documents\projet en c\calculatrice\division.h
+
+1774910017 source:c:\users\toshiba\documents\projet en c\calculatrice\multiplication.c
+	"Multiplication.h"
+
+1774908907 c:\users\toshiba\documents\projet en c\calculatrice\multiplication.h
+
+1774909573 source:c:\users\toshiba\documents\projet en c\calculatrice\soustraction.c
+	"Soustraction.h"
+
+1774908907 c:\users\toshiba\documents\projet en c\calculatrice\soustraction.h
+

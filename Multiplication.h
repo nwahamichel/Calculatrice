@@ -1,0 +1,4 @@
+#ifndef MULTIPLICATION_H_INCLUDED
+#define MULTIPLICATION_H_INCLUDED
+int Multiplication(int w,int v);
+#endif // MULTIPLICATION_H_INCLUDED
